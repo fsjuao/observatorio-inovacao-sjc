@@ -2,7 +2,7 @@
 
 **Aprendizagem por Projetos Integrados (API) · 1º semestre de Logística · Fatec São José dos Campos · equipe Seven Solutions**
 
-> 📌 Cópia de portfólio de **João Carlos Florencio de Sousa** (Product Owner). O projeto foi desenvolvido em equipe pela **Seven Solutions**; o repositório original, com o histórico completo de commits, está em [Seven-Soluctions/Observatorio_de_Inovacao](https://github.com/Seven-Soluctions/Observatorio_de_Inovacao).
+>  Cópia de portfólio de **João Carlos Florencio de Sousa** (Product Owner). O projeto foi desenvolvido em equipe pela **Seven Solutions**; o repositório original, com o histórico completo de commits, está em [Seven-Soluctions/Observatorio_de_Inovacao](https://github.com/Seven-Soluctions/Observatorio_de_Inovacao).
 
 Desenvolver o Observatório de Inovação de São José dos Campos, uma solução de análise e visualização de dados em Power BI que mapeia o ecossistema industrial e de serviços do município a partir de dados da Relação Anual de Informações Sociais (RAIS), em parceria com o CADI e a Secretaria de Inovação e Desenvolvimento Econômico de São José dos Campos.
 
