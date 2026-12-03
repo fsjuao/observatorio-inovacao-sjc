@@ -169,14 +169,20 @@ https://github.com/user-attachments/assets/04d8bdab-3866-4c99-9a2c-cf74f49cc3b2
 <img width="1365" height="767" alt="Página Distribuição Geográfica" src="https://github.com/user-attachments/assets/5afe7264-669f-4e30-be40-542598704c5d" />
 
 - Dashboard publicado (Power BI): [Clique aqui](https://app.powerbi.com/view?r=eyJrIjoiNzRjZTlmMTgtZGE0NC00ZjZmLThiMTMtNjczNTg2MzIyN2Q3IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
-- Relatório da Sprint 3: [Clique aqui](https://github.com/user-attachments/files/35537598/Relatorio_Sprint3.pdf)
+- Relatório da Sprint 3: [Clique aqui](../relatorios/Relatorio_Sprint3.pdf)
+- Todas as versões do painel: [`dashboards/`](../dashboards/README.md)
+- Bases de dados: [`dados/`](../dados/README.md)
+- Código de extração (Python): [`notebooks/01_filtro_RAIS_SJC.ipynb`](../notebooks/01_filtro_RAIS_SJC.ipynb)
 
 ---
 
 ## Registro das Sprints
 
-| Sprint            |  Entrega   | Status   | Histórico |
-|-------------------|------------|----------|-----------|
-| 01                | 28/09/2026 | entregue | [MVP](sp1.md)  |
-| 02                | 02/11/2026 | entregue | [MVP](sp2.md)  |
-| Feira de Soluções | dd/mm/aaaa | a fazer  | [MVP](#)  |
+| Sprint | Entrega | Status | MVP | Relatório | Painel |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 01 | 28/09/2026 | entregue | [MVP](sp1.md) | [PDF](../relatorios/Relatorio_Sprint1.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiMzM1ZjFmYzYtMjhiNC00Zjk2LTg0OWItY2ExYjE2NDliMDI1IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=b0eda75f0b95818c30e0) |
+| 02 | 02/11/2026 | entregue | [MVP](sp2.md) | [PDF](../relatorios/Relatorio_Sprint2.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNmMyNDNmMzUtMjk5Yi00ZTM1LTlmY2EtNDlhYzgxZmQzYzhjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| 03 | 27/11/2026 | entregue | esta página | [PDF](../relatorios/Relatorio_Sprint3.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNzRjZTlmMTgtZGE0NC00ZjZmLThiMTMtNjczNTg2MzIyN2Q3IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| Feira de Soluções | 03/12/2026 | apresentação | — | — | — |
+
+Todas as versões do painel: [`dashboards/`](../dashboards/README.md) · Todos os relatórios: [`relatorios/`](../relatorios/README.md)

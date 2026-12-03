@@ -11,7 +11,7 @@
 ## Descrição da Solução
 > O que é entregue nesta etapa é a base de dados tratada e modelada e o painel do Observatório de Inovação, com três páginas publicadas na web.
 - **Funcionalidades principais incluídas:**
-    - Filtragem refeita da RAIS Estabelecimentos 2024 para o município (código IBGE 354990), com remoção dos registros duplicados: 42.362 estabelecimentos e 204.684 vínculos ativos.
+    - Filtragem refeita da RAIS Estabelecimentos 2024 para o município (código IBGE 354990), com remoção dos registros duplicados no Power Query: 42.362 estabelecimentos e 204.684 vínculos ativos.
     - Modelo em estrela com uma tabela fato e cinco tabelas dimensão (atividade, porte da empresa, Simples Nacional, natureza jurídica e localidade), ligadas por relacionamentos 1:*. As tabelas dimensão foram construídas com as tabelas da CONCLA/IBGE e da Base dos Dados e são responsáveis pelo funcionamento dos filtros do painel.
     - Classificação dos setores em Agropecuária, Indústria, Construção, Comércio e Serviços, a partir do subsetor do IBGE.
     - Página **Início**, com o objetivo do Observatório e a navegação.
@@ -119,17 +119,22 @@ https://github.com/user-attachments/assets/8593fb50-1975-4d2e-b786-70efa1943553
 
 <img width="1917" height="1078" alt="Página Distribuição Geográfica" src="https://github.com/user-attachments/assets/90e64b2e-6310-48f5-9266-72be116d0c3a" />
 
-- Notebook de filtragem e refinamento dos dados (Google Colab): [Clique aqui](https://colab.research.google.com/drive/1du7vjnBfTXE3x-BC8cTGXzjk2bXjFn-6?usp=sharing)
 - Dashboard publicado (Power BI): [Clique aqui](https://app.powerbi.com/view?r=eyJrIjoiNmMyNDNmMzUtMjk5Yi00ZTM1LTlmY2EtNDlhYzgxZmQzYzhjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
-- Relatório da Sprint 2: [Clique aqui](https://github.com/user-attachments/files/35535803/Relatorio_Sprint2.pdf)
+- Relatório da Sprint 2: [Clique aqui](../relatorios/Relatorio_Sprint2.pdf)
+- Todas as versões do painel: [`dashboards/`](../dashboards/README.md)
+- Bases de dados: [`dados/`](../dados/README.md)
+- Código de extração (Python): [`notebooks/01_filtro_RAIS_SJC.ipynb`](../notebooks/01_filtro_RAIS_SJC.ipynb)
 
 
 ---
 
 ## Registro das Sprints
 
-| Sprint            |  Entrega   | Status   | Histórico |
-|-------------------|------------|----------|-----------|
-| 01                | 28/09/2026 | entregue | [MVP](sp1.md)  |
-| 03                | 27/11/2026 | entregue | [MVP](sp3.md)  |
-| Feira de Soluções | dd/mm/aaaa | a fazer  | [MVP](#)  |
+| Sprint | Entrega | Status | MVP | Relatório | Painel |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 01 | 28/09/2026 | entregue | [MVP](sp1.md) | [PDF](../relatorios/Relatorio_Sprint1.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiMzM1ZjFmYzYtMjhiNC00Zjk2LTg0OWItY2ExYjE2NDliMDI1IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=b0eda75f0b95818c30e0) |
+| 02 | 02/11/2026 | entregue | esta página | [PDF](../relatorios/Relatorio_Sprint2.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNmMyNDNmMzUtMjk5Yi00ZTM1LTlmY2EtNDlhYzgxZmQzYzhjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| 03 | 27/11/2026 | entregue | [MVP](sp3.md) | [PDF](../relatorios/Relatorio_Sprint3.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNzRjZTlmMTgtZGE0NC00ZjZmLThiMTMtNjczNTg2MzIyN2Q3IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| Feira de Soluções | 03/12/2026 | apresentação | — | — | — |
+
+Todas as versões do painel: [`dashboards/`](../dashboards/README.md) · Todos os relatórios: [`relatorios/`](../relatorios/README.md)

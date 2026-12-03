@@ -1,11 +1,30 @@
-# Aprendizado por Projeto Integrado - Seven Solutions 1° Semestre (API)
+# Observatório de Inovação de São José dos Campos
+
+**Aprendizagem por Projetos Integrados (API) · 1º semestre de Logística · Fatec São José dos Campos · equipe Seven Solutions**
 
 > 📌 Cópia de portfólio de **João Carlos Florencio de Sousa** (Product Owner). O projeto foi desenvolvido em equipe pela **Seven Solutions**; o repositório original, com o histórico completo de commits, está em [Seven-Soluctions/Observatorio_de_Inovacao](https://github.com/Seven-Soluctions/Observatorio_de_Inovacao).
 
 Desenvolver o Observatório de Inovação de São José dos Campos, uma solução de análise e visualização de dados em Power BI que mapeia o ecossistema industrial e de serviços do município a partir de dados da Relação Anual de Informações Sociais (RAIS), em parceria com o CADI e a Secretaria de Inovação e Desenvolvimento Econômico de São José dos Campos.
 
 
+[![Painel final](https://img.shields.io/badge/Painel_final-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNzRjZTlmMTgtZGE0NC00ZjZmLThiMTMtNjczNTg2MzIyN2Q3IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
+[![Relatórios](https://img.shields.io/badge/Relatórios-PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](relatorios/README.md)
+[![Notebook](https://img.shields.io/badge/Notebook-Python-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](notebooks/README.md)
+[![Dados](https://img.shields.io/badge/Dados-RAIS_2024-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](dados/README.md)
+
+# Estrutura do Repositório
+
+| Pasta | Conteúdo |
+|---|---|
+| [`MVP/`](MVP/README.md) | Resumo de cada entrega: objetivo, solução, backlog, critérios de aceitação e métricas de validação |
+| [`relatorios/`](relatorios/README.md) | Relatórios das sprints em PDF |
+| [`dashboards/`](dashboards/README.md) | Links das três versões do painel em Power BI |
+| [`dados/`](dados/README.md) | Bases usadas no painel: RAIS 2024 de São José dos Campos e CEPs por bairro e zona |
+| [`notebooks/`](notebooks/README.md) | Código em Python que filtra a RAIS nacional para o município |
+
+
 # Índice
+* [Estrutura do Repositório](#estrutura-do-repositório)
 * [Projeto (API)](#projeto-api)
 * [Equipe](#equipe)
 * [Objetivo do Projeto](#objetivo-do-projeto)
@@ -53,15 +72,15 @@ Desenvolver o **Observatório de Inovação de São José dos Campos**, uma plat
 | Tecnologia | Uso no projeto | Requisito |
 |------------|----------------|-----------|
 | Google Colab | Acesso e organização dos dados públicos e institucionais | RN.P.1 |
-| Python 3+ (pandas e numpy) | Extração, filtragem (município de SJC), verificação da qualidade e tratamento dos dados da RAIS | RN.P.2 |
-| Power BI | Modelagem dos dados (modelo em estrela) e visualização no Observatório | RN.P.3 |
+| Python 3+ (pandas e numpy) | Extração e filtragem da RAIS para o município de SJC ([notebook](notebooks/01_filtro_RAIS_SJC.ipynb)) | RN.P.2 |
+| Power BI | Remoção das duplicadas e das colunas sem uso no Power Query, modelagem dos dados (modelo em estrela) e visualização no Observatório ([painéis](dashboards/README.md)) | RN.P.3 |
 | GitHub | Versionamento do código e documentação técnica | RN.P.4 |
 | Anthropic Claude | Criação da identidade visual e do background do painel | RN.P.4 |
 
 
 # Fontes dos Dados
 
-Bases de dados utilizadas na construção do dashboard ao longo das sprints.
+Bases de dados utilizadas na construção do dashboard ao longo das sprints. As bases tratadas estão na pasta [`dados/`](dados/README.md).
 
 | Fonte | Conteúdo utilizado | Uso no dashboard | Sprint |
 |-------|--------------------|------------------|:------:|
@@ -136,9 +155,11 @@ Para agrupar os estabelecimentos por **zona e bairro de São José dos Campos**,
 
 # Registro das Sprints
 
-| Sprint            |  Entrega   | Status   | Histórico |
-|-------------------|------------|----------|-----------|
-| 01                | 28/09/2026 | entregue | [MVP](MVP/sp1.md)  |
-| 02                | 02/11/2026 | entregue | [MVP](MVP/sp2.md)  |
-| 03                | 27/11/2026 | entregue | [MVP](MVP/sp3.md)  |
-| Feira de Soluções | dd/mm/aaaa | a fazer  | [MVP](#)  |
+| Sprint | Entrega | Status | MVP | Relatório | Painel |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| 01 | 28/09/2026 | entregue | [MVP](MVP/sp1.md) | [PDF](relatorios/Relatorio_Sprint1.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiMzM1ZjFmYzYtMjhiNC00Zjk2LTg0OWItY2ExYjE2NDliMDI1IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=b0eda75f0b95818c30e0) |
+| 02 | 02/11/2026 | entregue | [MVP](MVP/sp2.md) | [PDF](relatorios/Relatorio_Sprint2.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNmMyNDNmMzUtMjk5Yi00ZTM1LTlmY2EtNDlhYzgxZmQzYzhjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| 03 | 27/11/2026 | entregue | [MVP](MVP/sp3.md) | [PDF](relatorios/Relatorio_Sprint3.pdf) | [Abrir](https://app.powerbi.com/view?r=eyJrIjoiNzRjZTlmMTgtZGE0NC00ZjZmLThiMTMtNjczNTg2MzIyN2Q3IiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9) |
+| Feira de Soluções | 03/12/2026 | apresentação | — | — | — |
+
+Todas as versões do painel: [`dashboards/`](dashboards/README.md) · Todos os relatórios: [`relatorios/`](relatorios/README.md)
