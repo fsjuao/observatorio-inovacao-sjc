@@ -23,3 +23,4 @@ Registro de cada entrega do projeto. Cada MVP traz o objetivo, a solução entre
 - **Painéis de cada sprint:** [`dashboards/`](../dashboards/README.md)
 - **Bases usadas no painel:** [`dados/`](../dados/README.md)
 - **Código de extração (Python):** [`notebooks/`](../notebooks/01_filtro_RAIS_SJC.ipynb)
+- **Relatórios de cada sprint:** [`relatorios/`](../relatorios/README.md)
