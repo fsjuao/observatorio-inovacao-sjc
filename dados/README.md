@@ -17,7 +17,7 @@ Bases usadas na construção do painel em Power BI.
 
 - A RAIS pública não traz CNPJ nem razão social. Os códigos (CNAE, porte, natureza jurídica etc.) são traduzidos pelas tabelas da [CONCLA/IBGE](https://concla.ibge.gov.br/) e pelo [dicionário da Base dos Dados](https://basedosdados.org/dataset/3e7c4d58-96ba-448e-b053-d385a829ef00?table=86b69f96-0bfe-45da-833b-6edc9a0af213).
 - A base de CEPs vai até 2018, então CEPs criados depois disso ficam sem bairro.
-- **Como a base foi gerada:** o notebook [`notebooks/01_filtro_RAIS_SJC.ipynb`](../notebooks/01_filtro_RAIS_SJC.ipynb) filtra a RAIS nacional para São José dos Campos (47.339 linhas). Em seguida, o Power Query do Power BI remove as linhas duplicadas, e a base fica com os 42.362 estabelecimentos deste arquivo.
+- **Como a base foi gerada:** o notebook [`notebooks/01_filtro_RAIS_SJC.ipynb`](../notebooks/01_filtro_RAIS_SJC.ipynb) filtra a RAIS nacional para São José dos Campos (47.339 linhas). Em seguida, no Power Query do Power BI foram removidas as linhas duplicadas, e a base fica com os 42.362 estabelecimentos deste arquivo.
 - O arquivo nacional da RAIS (`RAIS_ESTAB_PUB.txt`) não está no repositório por causa do tamanho.
 
 ## Licença da base de CEPs
