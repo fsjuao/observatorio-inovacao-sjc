@@ -2,7 +2,7 @@
 
 Código em Python usado para extrair os dados da RAIS e preparar a base do painel. O notebook foi desenvolvido no Google Colab e pode ser aberto no próprio GitHub, no Colab ou no Jupyter.
 
-## ⭐ Filtro da RAIS 2024 para São José dos Campos
+## Filtro da RAIS 2024 para São José dos Campos
 
 [![Ver o notebook](https://img.shields.io/badge/Ver_o_notebook-01__filtro__RAIS__SJC-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](01_filtro_RAIS_SJC.ipynb)
 [![Abrir no Colab](https://img.shields.io/badge/Abrir_no-Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/fsjuao/observatorio-inovacao-sjc/blob/main/notebooks/01_filtro_RAIS_SJC.ipynb)
